@@ -1,0 +1,36 @@
+{
+ "name": "Joglosemar Transit Sim",
+ "short_name": "Joglosemar",
+ "description": "Simulator masinis KRL/MRT/LRT dan sopir bus kota di Jogja, Solo, dan Semarang.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#0e1116",
+ "theme_color": "#b5162b",
+ "lang": "id",
+ "categories": [
+  "games",
+  "simulation"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
